@@ -1,13 +1,13 @@
 ###### This project demonstrates the use of basic and intermediate SQL queries on a relational database containing companies, departments, and employees. It includes data retrieval, filtering, sorting, aggregation, and table joins to analyze organizational data.
 
 ## 📂 Project Structure
-
-
+```md
 SQL_2-Basic_Intermediate_Queries
 │
 ├── Queries.sql
 ├── README.md
 └── Screenshots/
+```
 ---
 
 ## 🛠 Database Setup Screenshots
